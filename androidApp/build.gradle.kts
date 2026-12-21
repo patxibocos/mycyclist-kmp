@@ -7,7 +7,11 @@ plugins {
 
 android {
     namespace = "io.github.patxibocos.mycyclist"
-    compileSdk = 37
+    compileSdk {
+        version = release(37) {
+            minorApiLevel = 2
+        }
+    }
 
     defaultConfig {
         applicationId = "io.github.patxibocos.mycyclist"
